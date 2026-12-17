@@ -66,11 +66,8 @@ value against this risk is minimal.
 ### Risk 2: Authentication Bypass Through Weak Conditional Access
 
 **Control 1: Conditional Access Policies**
-Effectiveness: Low
-Justification: Policies exist in documentation but are not confirmed 
-as fully operational. They provide some theoretical protection against 
-authentication bypass but the CISO confirmed their operational 
-effectiveness cannot be relied upon.
+Effectiveness: Ineffective.
+Justification: Conditional access policies exist in documentation but are not confirmed as operational. Without evidence of their implementation and effectiveness, they cannot be relied upon to provide protection against authentication bypass through weak conditional access configurations.
 
 **Control 2: Privileged Access Management**
 Effectiveness: Absent
@@ -84,10 +81,8 @@ Justification: Periodic access reviews examine who has access but do
 not address authentication security configurations or detect 
 authentication bypass attempts.
 
-**Overall Control Effectiveness: Low**
-One control provides minimal theoretical protection through conditional 
-access policies but their operational status is unconfirmed. Remaining 
-controls are absent or ineffective against this specific risk.
+**Overall Control Effectiveness: Ineffective to Absent.**
+The conditional access policies are not confirmed as operational, while privileged access management is absent and periodic access reviews do not address authentication security configurations or detect bypass attempts. Existing controls provide no reliable protection against this specific risk.
 
 ---
 
@@ -581,22 +576,15 @@ failure arising from a non-functional policy approval process.
 ## Stage 6 Summary
 
 | Overall Control Effectiveness | Number of Risks | Percentage |
-|---|---|---|
-| High | 0 | 0% |
-| Moderate | 0 | 0% |
-| Low | 10 | 53% |
-| Ineffective to Absent | 9 | 47% |
+|---|---:|---:|
+| Low | 7 | 37% |
+| Low to Ineffective | 1 | 5% |
+| Low to Absent | 4 | 21% |
+| Ineffective to Absent | 4 | 21% |
+| Absent to Ineffective | 2 | 11% |
+| Absent | 1 | 5% |
 | **Total** | **19** | **100%** |
 
-No risk across any of Paraclete's four scope areas has controls 
-rated as high or moderate effectiveness. Ten risks have controls rated 
-as low effectiveness, meaning existing controls provide only minimal 
-protection. Nine risks have controls rated as ineffective to absent, 
-meaning existing controls provide no meaningful protection at all.
+No risk across any of Paraclete's four scope areas has controls rated as high or moderate effectiveness. Seven risks have an overall control effectiveness rating of Low, meaning existing controls provide only minimal protection. The remaining twelve risks have mixed or lower effectiveness ratings, including controls assessed as ineffective or absent.
 
-This control effectiveness profile directly reflects the Stage 3 
-finding that zero controls across all four scope areas were rated as 
-strong. The implication for Stage 7 is significant: with no controls 
-providing high or moderate effectiveness across any of the nineteen 
-identified risks, residual risk scores will remain very close to 
-inherent risk scores for most risks.
+This control effectiveness profile directly reflects the Stage 3 finding that zero controls across all four scope areas were rated as strong. The implication for Stage 7 is significant: with no controls providing high or moderate effectiveness across any of the nineteen identified risks, residual risk scores will remain close to inherent risk scores for most risks.
