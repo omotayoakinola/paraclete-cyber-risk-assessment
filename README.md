@@ -96,12 +96,15 @@ acceptable level.
 
 ---
 
-## Regulatory Frameworks Applied
+## Cybersecurity Framework, Regulatory and Industry References
 
-| Framework | Application |
-|---|---|
-| CBN Cybersecurity Framework for Payment Service Providers | Examination readiness assessment, governance posture evaluation, remediation prioritization |
-| Nigeria Data Protection Act 2023 (NDPA 2023) | Customer data classification, breach notification requirements, regulatory exposure assessment |
-| PCI-DSS | Customer financial data protection, encryption requirements, access control standards |
+The assessment was structured around NIST Cybersecurity Framework (CSF) 2.0, with relevant Nigerian regulatory obligations and industry security requirements considered in evaluating Paraclete's cybersecurity risk exposure.
+
+| Reference | Type | Application in the Assessment |
+|---|---|---|
+| NIST Cybersecurity Framework (CSF) 2.0 | Cybersecurity risk management framework | Provides a structured basis for assessing cybersecurity governance, identifying security gaps, evaluating risk management practices and organising improvement recommendations. |
+| Central Bank of Nigeria (CBN) Requirements | Regulatory obligations | Provides the relevant regulatory context for Paraclete's assumed CBN-regulated payment-services operations, including cybersecurity governance and examination readiness. |
+| Nigeria Data Protection Act 2023 (NDPA 2023) | Data protection legislation | Informs the assessment of personal data handling, access protection, data security and breach management obligations. |
+| Payment Card Industry Data Security Standard (PCI DSS) | Industry security standard | Provides relevant payment card data security requirements where Paraclete stores, processes or transmits cardholder data, or otherwise falls within PCI DSS scope. |
 
 ---
