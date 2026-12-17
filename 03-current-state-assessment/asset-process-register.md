@@ -48,13 +48,7 @@ permissions expanded beyond originally intended boundaries.
 
 **Customer Personal and Financial Data**
 Owner: Data Protection Officer.
-Scope relevance: Customer Data Handling. This is Paraclete's highest 
-sensitivity data asset, subject to NDPA 2023, CBN Cybersecurity 
-Framework, and PCI-DSS protection requirements. Directly connects to 
-the absence of a formal data classification policy identified in Q1 2026 
-and the Senior Product Operations Manager's disclosure of customer data 
-being stored in personal OneDrive folders and processed through an 
-unapproved external document conversion tool.
+Scope relevance: Customer Data Handling. This is Paraclete's highest sensitivity data asset. Its protection is assessed against relevant NIST Cybersecurity Framework (CSF) 2.0 outcomes, with applicable obligations under the NDPA 2023 and relevant CBN regulatory requirements also considered. PCI DSS requirements are relevant where the data or payment activities involve cardholder data and fall within PCI DSS scope. Directly connects to the absence of a formal data classification policy identified in Q1 2026 and the Senior Product Operations Manager's disclosure of customer data being stored in personal OneDrive folders and processed through an unapproved external document conversion tool.
 
 **Internal HR Data**
 Owner: Head of People Operations.
