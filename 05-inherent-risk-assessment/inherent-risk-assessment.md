@@ -4,13 +4,7 @@
 
 ## Purpose
 
-This document rates the inherent risk of each of the nineteen risks 
-identified in Stage 4. Inherent risk represents the raw risk level 
-that exists purely because of the threat and vulnerability, before 
-any controls are considered. Every risk is rated across two dimensions: 
-likelihood and impact, each scored on a scale of one to five. The 
-inherent risk score is calculated by multiplying likelihood by impact 
-and mapped to a risk level of low, medium, high, or critical.
+This document rates the inherent risk of each of the nineteen risks identified in Stage 4. Inherent risk represents the level of risk before existing controls are considered. Each risk is assessed using two dimensions: likelihood and impact, each scored on a scale of one to five. The inherent risk score is calculated by multiplying likelihood by impact and mapped to a risk level of low, medium, high, or critical. This 5×5 scoring methodology is an engagement-specific risk assessment approach adopted for the Paraclete simulation. NIST CSF 2.0 provides the primary cybersecurity risk management framework for the wider assessment but does not prescribe this particular scoring formula.
 
 ## Why Inherent Risk Is Calculated Before Controls
 
@@ -65,11 +59,7 @@ Former staff accounts are already confirmed as remaining active after
 exit. This condition is currently occurring at Paraclete.
 
 **Impact:** 5 — Severe
-**Justification:** Unauthorized access by a former staff member could 
-result in customer financial data exfiltration, internal HR record 
-exposure, compliance documentation manipulation, regulatory fines under 
-NDPA 2023 and CBN Cybersecurity Framework, potential PSSP licence 
-revocation, and material damage to the Series B fundraising round.
+**Justification:** Unauthorized access by a former staff member could result in customer financial data exfiltration, internal HR record exposure, and compliance documentation manipulation. These consequences could lead to a personal data breach, potential enforcement action under applicable NDPA 2023 provisions, adverse findings against relevant CBN requirements, and potential PSSP licence implications. The incident could also materially damage the Series B fundraising process.
 
 **Inherent Risk Score:** 25
 **Risk Level:** Critical
@@ -86,12 +76,7 @@ exists of active exploitation through these specific techniques at
 this time.
 
 **Impact:** 5 — Severe
-**Justification:** A successful authentication bypass would grant an 
-external attacker persistent unauthorized access to Paraclete's M365 
-environment, enabling customer financial data access, compliance record 
-manipulation, PCI-DSS non-compliance, adverse CBN examination findings, 
-and significant reputational and financial consequences ahead of the 
-Series B process.
+**Justification:** A successful authentication bypass would grant an external attacker unauthorized access to Paraclete's M365 environment, enabling access to customer financial data and manipulation of compliance records. This could result in a personal data breach, potential PCI DSS non-compliance where cardholder data is within scope, adverse CBN examination findings, and significant reputational and financial consequences ahead of the Series B process.
 
 **Inherent Risk Score:** 20
 **Risk Level:** Critical
@@ -107,12 +92,7 @@ contractors with any level of system access. However no confirmed
 evidence exists of active exploitation at this time.
 
 **Impact:** 5 — Severe
-**Justification:** Successful privilege escalation could enable an 
-insider to access Azure cloud infrastructure, M365 administrator 
-accounts, and customer financial data beyond their legitimate scope, 
-resulting in significant data breach, regulatory sanction under NDPA 
-2023 and CBN Cybersecurity Framework, and potential licence 
-implications for Paraclete as a PSSP.
+**Justification:** Successful privilege escalation could enable an insider to access Azure cloud infrastructure, M365 administrator accounts, and customer financial data beyond their legitimate scope, resulting in a significant data breach, potential enforcement action under applicable NDPA 2023 provisions, adverse findings against relevant CBN requirements, and potential licence implications for Paraclete as a PSSP.
 
 **Inherent Risk Score:** 20
 **Risk Level:** Critical
@@ -150,12 +130,7 @@ is currently occurring at Paraclete and affects every interaction
 with customer financial data daily.
 
 **Impact:** 5 — Severe
-**Justification:** Without data classification, sensitive customer 
-financial data is unprotected proportionate to its sensitivity, 
-creating conditions for a data breach that would trigger NDPA 2023 
-Section 24 sanctions, adverse CBN examination findings, PCI-DSS 
-non-compliance, and reputational damage that could materially impact 
-the Series B fundraising round.
+**Justification:** Without data classification, sensitive customer financial data may be stored, shared, or processed without protection proportionate to its sensitivity, creating conditions for a personal data breach or non-compliance with the personal data processing principles under Section 24 of the NDPA 2023. Such violations may result in enforcement action under Section 48, adverse CBN examination findings, potential PCI DSS non-compliance where cardholder data is within scope, and reputational damage that could materially affect the Series B fundraising round.
 
 **Inherent Risk Score:** 25
 **Risk Level:** Critical
@@ -191,12 +166,7 @@ formal permission review was eight months ago. This condition is
 currently confirmed as existing at Paraclete.
 
 **Impact:** 5 — Severe
-**Justification:** Expanded and unverified permissions enable both 
-internal actors and external attackers to access customer financial 
-data beyond legitimate scope, resulting in unauthorized data access, 
-regulatory sanction under NDPA 2023 and CBN Cybersecurity Framework, 
-loss of customer trust, and adverse findings during the Q4 2026 CBN 
-examination.
+**Justification:** Expanded and unverified permissions enable internal actors and external attackers who gain access to the M365 environment to reach customer financial data beyond legitimate scope. This could result in unauthorized data access, potential enforcement action under applicable NDPA 2023 provisions, adverse findings against relevant CBN requirements, loss of customer trust, and adverse findings during the Q4 2026 CBN examination.
 
 **Inherent Risk Score:** 25
 **Risk Level:** Critical
@@ -214,12 +184,7 @@ requires deliberate external targeting of a specific technical weakness
 not yet technically verified.
 
 **Impact:** 5 — Severe
-**Justification:** Customer financial data intercepted or exposed 
-through inadequate encryption would create significant PCI-DSS 
-non-compliance exposure, NDPA 2023 sanctions, potential financial 
-liability to affected customers, and reputational consequences that 
-would materially affect both the Series B process and the CBN 
-examination outcome.
+**Justification:** Customer financial data intercepted or exposed through inadequate encryption could result in a personal data breach, potential enforcement action under applicable NDPA 2023 provisions, and potential PCI DSS non-compliance where cardholder data is within scope. The incident could also create financial liability to affected customers and reputational consequences that materially affect the Series B process and CBN examination outcome.
 
 **Inherent Risk Score:** 15
 **Risk Level:** Critical
@@ -228,21 +193,10 @@ examination outcome.
 
 ### Risk 9: Regulatory Sanction Due to Absent Breach Notification Procedure
 **Likelihood:** 4 — Likely
-**Justification:** No operational breach notification procedure exists, 
-confirmed by inference from DPO interview and the overall governance 
-posture assessment. Given the confirmed existence of multiple high 
-severity risks across all four scope areas, the probability of a breach 
-occurring that would require notification is high. The absence of a 
-notification procedure means regulatory sanction following any breach 
-is highly likely.
+**Justification:** No operational breach notification procedure exists, as identified in the DPO interview findings. Given the confirmed security and data-handling weaknesses across Paraclete, a personal data breach requiring formal assessment is a credible possibility. Without a documented procedure, Paraclete may fail to determine whether a breach meets the NDPA 2023 notification threshold or complete required notifications within the applicable timeframe. The likelihood rating reflects the exposure created by this procedural gap, not an assumption that every breach will result in regulatory sanctions.
 
 **Impact:** 5 — Severe
-**Justification:** Failure to meet the NDPA 2023 72-hour breach 
-notification requirement would convert a manageable security incident 
-into a compounded regulatory violation with potential for substantial 
-fines, enforcement action, and licence review by CBN, in addition to 
-the reputational consequences of a delayed and uncoordinated breach 
-response.
+**Justification:** Failure to meet applicable NDPA 2023 breach notification obligations could turn a manageable security incident into a compounded regulatory violation, potentially resulting in enforcement action, substantial fines, and reputational damage. Where the breach is likely to result in a high risk to affected data subjects, failure to communicate with them as required could further increase regulatory exposure.
 
 **Inherent Risk Score:** 20
 **Risk Level:** Critical
@@ -473,18 +427,7 @@ as critical at the inherent risk level. This exceptional finding
 reflects the severity and systemic nature of the control gaps 
 identified across all four scope areas in Stage 3.
 
-The concentration of critical risks is explained by three factors. 
-First, ten of the nineteen risks carry a likelihood rating of five, 
-meaning the conditions driving those risks are already confirmed as 
-occurring at Paraclete right now rather than being future 
-possibilities. Second, fifteen of the nineteen risks carry an impact 
-rating of five, reflecting the severe regulatory, financial, and 
-reputational consequences that any significant security incident would 
-have for a PSSP processing NGN 2.1 billion monthly with a CBN 
-examination in Q4 2026 and a planned Series B fundraising round. 
-Third, the complete absence of strong controls across all four scope 
-areas means there are no effective mitigating factors to reduce 
-inherent risk ratings below critical for any identified risk.
+The concentration of critical risks is explained by three factors. First, twelve of the nineteen risks carry a likelihood rating of five, meaning the conditions driving those risks are already confirmed as occurring at Paraclete rather than being future possibilities. Second, twelve of the nineteen risks carry an impact rating of five, reflecting the potentially severe regulatory, financial, and reputational consequences of significant security incidents for a PSSP processing NGN 2.1 billion monthly, with a CBN examination expected in Q4 2026 and a planned Series B fundraising round. Third, the inherent risk ratings reflect the exposure before existing controls are considered. All nineteen risks therefore remain critical at the inherent risk stage.
 
 All nineteen critical risks will be carried forward into Stage 6 
 where existing controls will be formally assessed, and Stage 7 where 
