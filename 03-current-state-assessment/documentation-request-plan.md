@@ -4,12 +4,7 @@
 
 ## Purpose
 
-This document outlines the structured documentation request plan for 
-the Paraclete cyber risk assessment. It identifies the specific 
-evidence required from each of the seven stakeholders across the four 
-defined scope areas. Every request is justified by either a scope area 
-requirement, a flagged incident from Q1 2026, or a regulatory obligation 
-under the CBN Cybersecurity Framework, NDPA 2023, or PCI-DSS.
+This document outlines the structured documentation request plan for the Paraclete cyber risk assessment. It identifies the specific evidence required from each of the seven stakeholders across the four defined scope areas. Evidence requests are informed by the assessment scope, the three flagged incidents from Q1 2026, the NIST Cybersecurity Framework (CSF) 2.0 assessment approach, and applicable regulatory and industry requirements, including relevant CBN obligations, the Nigeria Data Protection Act 2023 (NDPA 2023), and PCI DSS where Paraclete's payment activities fall within its scope.
 
 The plan deliberately distinguishes between two categories of evidence: 
 policy documents that show what should exist, and technical evidence 
@@ -122,19 +117,14 @@ inconvenient.
 
 ## Summary of Evidence Categories
 
-Every documentation request across all seven stakeholders falls into 
-one of three justification categories:
+Every documentation request across all seven stakeholders is justified by one or more of the following four categories:
 
-**Scope area requirement:** The document is needed to assess one of 
-the four defined areas.
+**Scope area requirement:** The document is needed to assess one of the four defined areas.
 
-**Flagged incident:** The document is needed to understand the cause, 
-impact, or current remediation status of one of the three Q1 2026 
-concerns.
+**Flagged incident:** The document is needed to understand the cause, impact, or current remediation status of one of the three Q1 2026 concerns.
 
-**Regulatory obligation:** The document is needed to assess compliance 
-with CBN Cybersecurity Framework, NDPA 2023, or PCI-DSS requirements.
+**Cybersecurity framework assessment:** The document provides evidence needed to evaluate Paraclete's cybersecurity governance, risk management practices, and security controls against relevant NIST Cybersecurity Framework (CSF) 2.0 outcomes.
 
-No documentation request exists outside these three justifications. 
-Every piece of evidence requested has a clear purpose tied directly 
-to the assessment objective.
+**Regulatory or industry requirement:** The document is needed to assess relevant obligations under the CBN regulatory context and NDPA 2023, or applicable PCI DSS requirements where Paraclete's payment activities fall within its scope.
+
+No documentation request exists outside these four justification categories. Every piece of evidence requested has a clear purpose tied directly to the assessment objective.
