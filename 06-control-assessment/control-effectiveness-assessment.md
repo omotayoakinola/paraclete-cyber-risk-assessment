@@ -244,7 +244,7 @@ in a timely manner.
 
 **Control 3: Data Classification Policy**
 Effectiveness: Absent
-Justification: Without data classification, there is no framework 
+Justification: Risk 9, there is no framework 
 defining who should have access to what categories of customer data, 
 making it impossible to systematically assess whether current 
 permission assignments are appropriate.
@@ -299,10 +299,7 @@ what timeframe.
 
 **Control 2: Data Classification Policy**
 Effectiveness: Absent
-Justification: Without data classification, the organization cannot 
-determine what data is subject to breach notification requirements 
-under NDPA 2023 or PCI-DSS, making any breach notification attempt 
-unstructured and likely incomplete.
+Justification: No data classification policy exists to help the organization identify, categorize, and handle personal and sensitive data consistently. This weakens its ability to identify affected information and assess the potential impact of a data breach. However, whether a breach triggers notification under the NDPA 2023 depends on the applicable legal notification thresholds, not simply on the absence of a classification policy. Any applicable PCI DSS incident-response and notification obligations must be assessed separately where cardholder data is within scope.
 
 **Control 3: Remediation Tracking Control**
 Effectiveness: Ineffective
