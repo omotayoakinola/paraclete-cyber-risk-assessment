@@ -537,11 +537,7 @@ operationalized.
 operational, meaning third-party risk assessments are not being 
 conducted despite the policy requirement existing in draft form.
 
-**Risk implication:** Vendors with access to cloud systems containing 
-customer financial data have not been formally assessed for security 
-risk. This creates both a direct security exposure and a compliance 
-gap under the CBN Cybersecurity Framework, which requires financial 
-institutions to assess and manage third-party risk.
+**Risk implication:** Vendors with access to cloud systems containing customer financial data have not been formally assessed for security risk. This creates a direct security exposure and a regulatory compliance concern in relation to applicable CBN third-party risk management requirements. It also represents a gap against the NIST Cybersecurity Framework (CSF) 2.0, particularly its supply chain risk management outcomes under the Govern function.
 
 **Follow-up document requested:** Draft Third-Party Risk Management 
 Policy and a list of current vendors with access to or adjacency to 
