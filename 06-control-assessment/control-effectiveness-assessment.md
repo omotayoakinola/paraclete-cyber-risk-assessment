@@ -40,9 +40,7 @@ completion.
 
 **Control 2: Conditional Access Policies**
 Effectiveness: Ineffective
-Justification: Conditional access policies are not confirmed as 
-operational, meaning they provide no reliable barrier against a former 
-staff member accessing M365 using still-active credentials.
+Justification: Conditional access policies exist in documentation but are not confirmed as operational. Without evidence of their implementation and effectiveness, they cannot be relied upon to provide protection against authentication bypass through weak conditional access configurations.
 
 **Control 3: Privileged Access Management**
 Effectiveness: Absent
@@ -164,11 +162,7 @@ in handling customer financial data proportionate to its sensitivity.
 
 **Control 2: Acceptable Use Guidelines**
 Effectiveness: Ineffective
-Justification: The Acceptable Use Policy exists but has no monitoring 
-or enforcement mechanism. Without data classification defining what 
-constitutes sensitive data, the acceptable use policy cannot 
-effectively guide staff behavior around customer financial data 
-specifically.
+Justification: The Acceptable Use Policy exists and establishes restrictions on the handling of business information. However, it has no monitoring or enforcement mechanism. Confirmed use of unapproved channels for customer data demonstrates that the policy is not being effectively enforced.
 
 **Control 3: Access Restriction to Customer Data**
 Effectiveness: Low
@@ -179,11 +173,7 @@ the complete absence of data classification guidance.
 
 **Control 4: Encryption of Customer Data**
 Effectiveness: Low
-Justification: Some encryption may exist within Azure infrastructure 
-but no documented encryption standard has been defined or communicated. 
-Without data classification determining what requires encryption, 
-encryption controls cannot be systematically applied proportionate to 
-data sensitivity.
+Justification:  Some encryption capability may exist within Azure infrastructure, but no documented encryption standard has been defined or communicated. Without a defined standard and evidence of consistent implementation, the organization cannot establish whether customer data is adequately protected across its storage services.
 
 **Overall Control Effectiveness: Low to Ineffective**
 The foundational control needed to address this risk, data 
@@ -206,9 +196,7 @@ mechanism cannot prevent violations that are already occurring.
 
 **Control 2: Data Classification Policy**
 Effectiveness: Absent
-Justification: No data classification policy exists to help staff 
-understand the sensitivity of the data they are mishandling or the 
-consequences of doing so through unapproved channels.
+Justification: No data classification policy exists to help staff identify and categorize customer data according to its sensitivity. This limits the organization's ability to communicate and apply handling requirements proportionate to the sensitivity of the information.
 
 **Control 3: Management Reinforcement of Security Behaviors**
 Effectiveness: Absent
@@ -244,10 +232,7 @@ in a timely manner.
 
 **Control 3: Data Classification Policy**
 Effectiveness: Absent
-Justification: Risk 9, there is no framework 
-defining who should have access to what categories of customer data, 
-making it impossible to systematically assess whether current 
-permission assignments are appropriate.
+Justification: No data classification policy exists to categorize customer data according to its sensitivity. Without consistent classification, Paraclete lacks a basis for applying access restrictions proportionate to the sensitivity of the information. However, classification alone does not determine user permissions or replace formal access-control reviews.
 
 **Overall Control Effectiveness: Low**
 One control provides minimal protection through access restrictions 
@@ -260,18 +245,11 @@ Remaining controls are ineffective or absent against this specific risk.
 
 **Control 1: Encryption of Customer Data**
 Effectiveness: Low
-Justification: Some encryption capability exists within Azure 
-infrastructure but no documented encryption standard has been defined 
-or applied systematically. The absence of a data classification policy 
-means encryption cannot be applied proportionate to data sensitivity 
-across all storage services.
+Justification: Some encryption capability exists within Azure infrastructure, but no documented encryption standard has been defined or applied systematically. Without documented requirements and evidence of implementation, Paraclete cannot demonstrate that customer data is consistently protected against interception or unauthorized exposure across its cloud environment.
 
 **Control 2: Data Classification Policy**
 Effectiveness: Absent
-Justification: Without data classification defining what data requires 
-what level of encryption protection, encryption controls cannot be 
-systematically applied or verified across Paraclete's cloud 
-environment.
+Justification: No data classification policy exists to categorize customer data according to its sensitivity. This limits Paraclete's ability to apply and prioritize encryption protections based on the sensitivity of the information. However, data classification alone does not establish encryption requirements; these should also be defined in a documented encryption standard.
 
 **Control 3: Access Restriction to Customer Data**
 Effectiveness: Low
@@ -292,10 +270,7 @@ is absent.
 
 **Control 1: Breach Notification Procedure**
 Effectiveness: Absent
-Justification: No operational breach notification procedure exists 
-at Paraclete. The organization cannot currently determine what 
-constitutes a notifiable breach, who should be notified, or within 
-what timeframe.
+Justification: No operational breach notification procedure exists at Paraclete. Without a defined process, the organization lacks clear internal steps for identifying and assessing potential personal data breaches, escalating incidents to the appropriate personnel, and determining whether notification to the relevant authorities or affected individuals is required under applicable legal and regulatory obligations.
 
 **Control 2: Data Classification Policy**
 Effectiveness: Absent
@@ -308,9 +283,7 @@ findings but does not address the absence of a breach notification
 procedure as an operational control gap requiring immediate remediation.
 
 **Overall Control Effectiveness: Absent**
-No controls exist to address this risk. Both the breach notification 
-procedure and the data classification policy that would inform it are 
-completely absent. This risk has zero protective controls in place.
+The two controls directly needed to address this risk, the breach notification procedure and data classification policy, are absent. Although a remediation tracker exists, it does not provide operational protection against this risk. Consequently, Paraclete has no effective controls in place to support the identification, assessment, escalation and notification of reportable data breaches.
 
 ---
 
@@ -405,10 +378,7 @@ effectiveness.
 
 **Control 1: Credential Sharing Detection**
 Effectiveness: Absent
-Justification: Audit logs are not regularly reviewed, meaning the 
-credential sharing practice already confirmed during the Senior Product 
-Operations Manager interview has gone undetected and unchallenged. 
-No detective control exists to identify or prevent this behavior.
+Justification: No regular audit log monitoring and review process exists to identify suspicious account activity or potential credential sharing. Credential sharing has already been confirmed during the Senior Product Operations Manager interview, and the absence of a detective monitoring process means this behaviour is not being systematically identified or escalated.
 
 **Control 2: Acceptable Use Guidelines**
 Effectiveness: Ineffective
