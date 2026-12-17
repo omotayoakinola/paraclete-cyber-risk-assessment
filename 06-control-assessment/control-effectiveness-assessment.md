@@ -577,14 +577,14 @@ failure arising from a non-functional policy approval process.
 
 | Overall Control Effectiveness | Number of Risks | Percentage |
 |---|---:|---:|
-| Low | 7 | 37% |
+| Low | 8 | 42% |
 | Low to Ineffective | 1 | 5% |
 | Low to Absent | 4 | 21% |
-| Ineffective to Absent | 4 | 21% |
+| Ineffective to Absent | 3 | 16% |
 | Absent to Ineffective | 2 | 11% |
 | Absent | 1 | 5% |
 | **Total** | **19** | **100%** |
 
-No risk across any of Paraclete's four scope areas has controls rated as high or moderate effectiveness. Seven risks have an overall control effectiveness rating of Low, meaning existing controls provide only minimal protection. The remaining twelve risks have mixed or lower effectiveness ratings, including controls assessed as ineffective or absent.
+No risk across any of Paraclete's four scope areas has controls rated as high or moderate effectiveness. Eight risks have an overall control effectiveness rating of Low, meaning existing controls provide only minimal protection. The remaining eleven risks have mixed or lower effectiveness ratings, including controls assessed as ineffective or absent.
 
 This control effectiveness profile directly reflects the Stage 3 finding that zero controls across all four scope areas were rated as strong. The implication for Stage 7 is significant: with no controls providing high or moderate effectiveness across any of the nineteen identified risks, residual risk scores will remain close to inherent risk scores for most risks.
